@@ -1,0 +1,39 @@
+# 用户库 users.db 由 server 首次启动自动生成，不入库（备份只需拷这个文件）
+users.db
+
+# ---------- 数据库备份与运行时快照（分卷 kaogong.db.part-* 入库；克隆后用 assemble_db.py 合并） ----------
+*.db.bak*
+*.sqlite
+*.sqlite3
+# 由分卷合并出来的运行时题库（assemble_db.py 生成，不入库）
+/kaogong.db
+# 本地改动备份目录
+.bak/
+
+# ---------- 题库配图 90-图片/ 随仓库提供（单文件小、总量大，走普通 git） ----------
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---------- 日志与运行时产物 ----------
+*.log
+*.out
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- 打包产物 ----------
+*.egg
+
+# 离线健康快检结果（由 check_integrity.py 生成，不入库）
+kaogong-integrity.json
+
+# 本地变更记录（不入库）
+/CHANGELOG.md
